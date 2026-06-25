@@ -1,0 +1,54 @@
+.navbar-expand-lg
+{
+    color: whitesmoke !important;
+  border:2px solid whitesmoke !important;
+  border-radius: 10px;
+  box-shadow: 8px 4px 8px 4px #a97504 !important;
+  background-color: black;
+  
+}
+
+.btn{
+    color: whitesmoke;
+    border: 1px solid #a97504 !important;
+}
+.signup a:hover {
+    color: #a97504 !important;
+}
+
+.signup{
+    color: whitesmoke;
+}
+.form-check-label{
+    color: whitesmoke;
+}
+.copyright{
+    color: #a97504 !important;
+}
+.copyright i{
+    color: whitesmoke !important;
+}
+
+.navbar-brand {
+    color: whitesmoke !important;
+    font-size: 25px !important;
+}
+
+
+.card-header{
+    color: #a97504;
+    background-color: black;
+    
+}
+.card-body{
+    color: #a97504;
+    background-color: black;
+}
+.card{
+    border: 2px solid whitesmoke;
+    box-shadow: 8px 4px 8px 4px #a97504;
+}
+
+.nav-item a{
+    color: whitesmoke !important;
+}

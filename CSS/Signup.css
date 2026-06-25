@@ -1,0 +1,48 @@
+.navbar-expand-lg
+{
+    color: whitesmoke !important;
+  border:2px solid whitesmoke !important;
+  border-radius: 10px;
+  box-shadow: 8px 4px 8px 4px #a97504 !important;
+  background-color: black;
+  
+}
+
+.btn{
+    color: whitesmoke !important;
+    border: 1px solid #a97504 !important;
+}
+
+
+.navbar-brand {
+    color: whitesmoke !important;
+    font-size: 25px !important;
+}
+
+
+.nav-item a{
+    color: whitesmoke !important;
+}
+ .card-plain{
+    background-color: transparent;
+    border: 2px solid whitesmoke !important;
+    box-shadow: 8px 4px 8px 4px #a97504 !important;
+}
+.card-header{
+    background-color: transparent !important;
+}
+.card-header p{
+    color: whitesmoke !important;
+}
+.card-footer p{
+    color: whitesmoke;
+}
+.card-footer a{
+    color: #a97504;
+}
+.form-check-label{
+    color: #a97504 !important;
+}
+.form-check-label a{
+    color: white !important;
+}

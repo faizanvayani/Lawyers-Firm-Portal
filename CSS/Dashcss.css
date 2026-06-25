@@ -1,0 +1,89 @@
+.sidenav 
+{
+  border:2px solid whitesmoke;
+  border-radius: 5px;
+  box-shadow: 8px 4px 8px 4px #a97504 !important;
+  
+}
+.sidenav:hover{
+    color: #a97504;
+}
+.nav-link 
+{
+border: 1px solid #a97504;
+}
+.nav-link a
+{
+border: none;
+}
+
+.navbar-brand span{
+    color: whitesmoke;
+}
+.sidenav-header{
+    border: transparent;
+}
+
+.nav-item h6{
+    color: #a97504;
+    font-size: 15px;
+ 
+}
+.d-sm-inline{
+    color: whitesmoke;
+    
+ 
+}
+.g-sidenav-show{
+    color: #a97504;
+    
+}
+
+.card-header{
+    color: orange;
+    background-color: black;
+    
+}
+.card-body{
+    color: #a97504;
+    background-color: black;
+}
+.card{
+    border: 2px solid whitesmoke;
+    box-shadow: 8px 4px 8px 4px #a97504;
+}
+.card-footer{
+    background-color: black !important; 
+}
+.icon-shape{
+    border: 1px solid whitesmoke;
+    background-color: #a97504;
+}
+.mb-0{
+    color: whitesmoke;
+}
+.breadcrumb{
+    color: orange;
+    background-color: transparent;
+}
+.breadcrumb-item a{
+color: #a97504;
+}
+.pe-1{
+    border: 2px solid #a97504;
+}
+.table{
+    color: #a97504;
+}
+.timeline-content p{
+    color: #a97504;
+}
+.copyright i{
+    color: whitesmoke;
+}
+.nav-item a{
+    color: whitesmoke !important;
+}
+.nav-footer a {
+    border: none !important;
+}
